@@ -3,7 +3,7 @@
  "package": "langdiff",
  "version": "1.0.0",
  "title": "مكتبة langdiff للغة APL",
- "description": "مكتبة langdiff للغة APL. كلمات عربية للغة APL تلف حزمة langdiff.",
+ "description": "معالجة مخرجات النماذج المتدفّقة بأسماء عربية: تحليل JSON الجزئي ودفع الأجزاء.",
  "entry": "langdiff_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
